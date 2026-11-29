@@ -36,6 +36,7 @@ Turn every failure site into a typed envelope carrying a stable `code`, `context
 6. **Install the runtime handler once**, at process entry before application code:
    ```ts
    import { installAgentHandler } from 'clearerr'
+   
    installAgentHandler()
    ```
    Uncaught `ClearerrError` instances become one JSON line on stderr and exit `1`.
