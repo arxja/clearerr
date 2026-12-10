@@ -19,6 +19,10 @@ coverage, CI, runtime handler, agent consumption, and migration - start at
 >This project is under **development**. </br>
 >**Status**: Development 
 
+>[!NOTE]
+>This is an **educational** and **experimental** artifact </br>
+> I ran a paired pilot on error-handling format: context-selected single-line JSON vs raw traces, 5 tasks × 5 mid-tier models. I saw ~38% token reduction and +44pp verified single-shot resolution. I’m treating it as a pilot because n is small and tasks are nested.
+
 ## Install
 
 ```sh
