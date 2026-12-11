@@ -7,10 +7,6 @@ Your agent can't fix what it can't parse. `clearerr` replaces ad-hoc
 location, structured context, fix hint, and cause chain, then enforces it at
 lint time and emits one-line JSON to stderr for agent consumption.
 
-Validated in a paired study (5 real failures, temp 0, mid-tier model):
-**+40pp one-shot diagnosis success · −36% total tokens · −50% tool calls**
-vs raw stack traces.
-
 For the complete walkthrough - install, first envelope, registry, scanning,
 coverage, CI, runtime handler, agent consumption, and migration - start at
 [docs/usage/start-here.md](https://github.com/arxja/clearerr/blob/main/docs/usage/start-here.md).
@@ -21,7 +17,7 @@ coverage, CI, runtime handler, agent consumption, and migration - start at
 
 >[!NOTE]
 >This is an **educational** and **experimental** artifact </br>
-> I ran a paired pilot on error-handling format: context-selected single-line JSON vs raw traces, 5 tasks × 5 mid-tier models. I saw ~38% token reduction and +44pp verified single-shot resolution. I’m treating it as a pilot because n is small and tasks are nested.
+> I ran a paired pilot on error-handling format: context-selected single-line JSON vs raw traces, 5 tasks with 5 mid-tier models. I saw ~38% token reduction and +44pp verified single-shot resolution. I’m treating it as a pilot because n is small and tasks are nested.
 
 ## Install
 
